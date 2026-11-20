@@ -1,0 +1,34 @@
+# Virtual Environment
+venv/
+venv311/
+.env/
+
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# Logs
+*.log
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# SQLite databases
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db

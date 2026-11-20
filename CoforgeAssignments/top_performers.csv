@@ -1,0 +1,22 @@
+EmployeeID,EmployeeName,Age,Gender,Department,Designation,Location,ExperienceYears,Salary,PerformanceRating,JoiningDate,ProjectID,EmploymentType,TrainingHours,ProjectsCompleted,LeaveDays,OvertimeHours,Bonus,ManagerID,WorkMode,SalaryCategory,PerformanceCategory,SalaryPerExperience,TenureYears,SalaryRank
+COF1002,Diya Verma,38,Female,Data Analytics,BI Developer,Noida,16,2002000,3,2017-03-01,PRJ102,Permanent,30,12,2,28,100000,MGR02,Office,High,Medium,125125.0,9.704109589041096,1.0
+COF1004,Ananya Singh,39,Female,Quality Assurance,QA Engineer,Hyderabad,17,2136000,2,2011-11-21,PRJ104,Permanent,64,9,23,40,308000,MGR04,Hybrid,High,Low,125647.05882352941,14.983561643835616,1.0
+COF1005,Aditya Mehta,35,Male,Cloud & DevOps,Cloud Engineer,Mumbai,13,1606000,2,2020-09-20,PRJ105,Permanent,84,6,15,19,61000,MGR05,Office,High,Low,123538.46153846153,6.145205479452055,2.0
+COF1010,Sanya Mishra,35,Female,AI & ML,ML Engineer,Mumbai,13,1654000,5,2022-08-31,PRJ102,Permanent,42,2,5,8,191000,MGR03,Hybrid,High,High,127230.76923076923,4.2,2.0
+COF1013,Karan Gupta,34,Male,HR,HR Executive,Bengaluru,12,1575000,2,2014-10-15,PRJ105,Contract,24,14,3,3,79000,MGR06,Hybrid,High,Low,131250.0,12.082191780821917,2.0
+COF1015,Rahul Mehta,38,Male,Engineering,Software Engineer,Mumbai,16,1830000,2,2025-10-26,PRJ107,Permanent,32,12,5,18,197000,MGR01,Remote,High,Low,114375.0,1.0438356164383562,2.0
+COF1018,Tanya Nair,38,Female,Quality Assurance,Automation Tester,Bengaluru,16,2035000,4,2020-08-06,PRJ102,Permanent,42,13,20,60,286000,MGR04,Remote,High,High,127187.5,6.2684931506849315,2.0
+COF1021,Varun Sharma,38,Male,Finance,Finance Analyst,Pune,16,1778000,2,2010-12-21,PRJ105,Permanent,22,6,23,10,244000,MGR07,Remote,High,Low,111125.0,15.901369863013699,1.0
+COF1022,Riya Verma,33,Female,Engineering,Tech Lead,Noida,11,1571000,5,2015-03-27,PRJ106,Permanent,29,12,15,32,257000,MGR01,Hybrid,High,High,142818.18181818182,11.635616438356164,3.0
+COF1025,Dev Mehta,37,Male,Quality Assurance,Automation Tester,Mumbai,15,1802000,5,2016-06-04,PRJ101,Contract,31,2,4,35,73000,MGR04,Hybrid,High,High,120133.33333333333,10.443835616438356,3.0
+COF1027,Yash Joshi,33,Male,HR,HR Executive,Noida,11,1533000,5,2016-11-07,PRJ103,Permanent,40,3,23,12,250000,MGR06,Remote,High,High,139363.63636363635,10.016438356164384,3.0
+COF1031,Ishaan Sharma,38,Male,AI & ML,Data Scientist,Pune,16,1992000,2,2023-02-17,PRJ107,Contract,6,3,18,60,197000,MGR03,Hybrid,High,Low,124500.0,3.734246575342466,1.0
+COF1033,Akash Gupta,37,Male,Cloud & DevOps,DevOps Engineer,Bengaluru,15,1894000,3,2025-01-26,PRJ101,Permanent,40,2,22,31,96000,MGR05,Remote,High,Medium,126266.66666666667,1.7917808219178082,1.0
+COF1036,Muskan Kapoor,39,Female,Engineering,Senior Software Engineer,Pune,17,2073000,4,2015-10-06,PRJ104,Permanent,50,11,11,7,328000,MGR01,Remote,High,High,121941.17647058824,11.106849315068493,1.0
+COF1037,Siddharth Joshi,34,Male,Data Analytics,BI Developer,Noida,12,1548000,3,2021-01-20,PRJ105,Contract,32,7,23,25,61000,MGR02,Hybrid,High,Medium,129000.0,5.810958904109589,3.0
+COF1038,Avni Nair,36,Female,AI & ML,AI Engineer,Bengaluru,11,1398000,3,2015-07-13,PRJ106,Permanent,12,11,17,32,202000,MGR03,Office,High,Medium,127090.90909090909,11.33972602739726,3.0
+COF1040,Ritika Mishra,32,Female,Cloud & DevOps,DevOps Engineer,Mumbai,10,1324000,4,2021-12-17,PRJ108,Permanent,83,4,3,10,55000,MGR05,Hybrid,High,High,132400.0,4.904109589041096,3.0
+COF1042,Palak Verma,36,Female,Finance,Finance Manager,Noida,14,1753000,5,2019-07-31,PRJ102,Permanent,47,4,10,20,128000,MGR07,Remote,High,High,125214.28571428571,7.287671232876712,2.0
+COF1044,Anika Singh,34,Female,Data Analytics,Data Analyst,Hyderabad,12,1671000,2,2016-12-19,PRJ104,Permanent,57,3,20,65,177000,MGR02,Office,High,Low,139250.0,9.901369863013699,2.0
+COF1048,Mansi Nair,39,Female,HR,HR Executive,Bengaluru,17,1965000,2,2011-04-19,PRJ108,Permanent,19,6,20,0,325000,MGR06,Remote,High,Low,115588.23529411765,15.575342465753424,1.0
+COF1049,Dhruv Rao,35,Male,Finance,Finance Manager,Hyderabad,13,1598000,4,2013-02-21,PRJ101,Contract,6,6,20,36,81000,MGR07,Hybrid,High,High,122923.07692307692,13.728767123287671,3.0
