@@ -1,0 +1,52 @@
+from openai import AzureOpenAI
+
+from config.settings import *
+
+from prompts.claim_prompt import (
+    SYSTEM_PROMPT,
+    HUMAN_PROMPT
+)
+
+
+client = AzureOpenAI(
+    api_key=AZURE_OPENAI_API_KEY,
+    azure_endpoint=AZURE_OPENAI_ENDPOINT,
+    api_version=AZURE_OPENAI_API_VERSION
+)
+
+
+def generate_claim_explanation(
+        customer_name,
+        claim_result
+):
+
+    human_prompt = HUMAN_PROMPT.format(
+        customer_name=customer_name,
+        claim_result=claim_result
+    )
+
+    response = client.chat.completions.create(
+
+        model=
+        AZURE_OPENAI_DEPLOYMENT,
+
+        messages=[
+            {
+                "role": "system",
+                "content":
+                SYSTEM_PROMPT
+            },
+
+            {
+                "role": "user",
+                "content":
+                human_prompt
+            }
+        ]
+    )
+
+    return (
+        response
+        .choices[0]
+        .message.content
+    )
