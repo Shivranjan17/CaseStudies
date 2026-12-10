@@ -2,8 +2,8 @@ import pandas as pd
 import re
 from sqlalchemy import create_engine
 
-INPUT_FILE = "data/customer_orders.csv"
-
+#INPUT_FILE = "data/customer_orders.csv"
+INPUT_FILE = "data/customer_orders_day2.csv"
 df = pd.read_csv(INPUT_FILE)
 
 print("=" * 50)
@@ -115,8 +115,13 @@ rejects = pd.concat([rejects, long_names])
 
 rejects = rejects.drop_duplicates()
 
+# rejects.to_csv(
+#     "customer_orders_rejects.csv",
+#     index=False
+# )
+
 rejects.to_csv(
-    "customer_orders_rejects.csv",
+    "customer_orders_rejectsday2.csv",
     index=False
 )
 
@@ -169,11 +174,14 @@ df_clean["Customer_Segment"] = (
     .apply(get_segment)
 )
 
+# df_clean.to_csv(
+#     "customer_orders_clean.csv",
+#     index=False
+# )
 df_clean.to_csv(
-    "customer_orders_clean.csv",
+    "customer_orders_cleanday2.csv",
     index=False
 )
-
 
 print(f"Total Cleaned Records : {len(df_clean)}")
 
@@ -181,8 +189,15 @@ engine = create_engine(
     "mysql+pymysql://root:root123@localhost/customer_order_DB"
 )
 
+# df_clean.to_sql(
+#     "customer_orders",
+#     con=engine,
+#     if_exists="append",
+#     index=False
+# )
+
 df_clean.to_sql(
-    "customer_orders",
+    "customer_ordersday2",
     con=engine,
     if_exists="append",
     index=False
